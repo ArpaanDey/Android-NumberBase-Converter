@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".AFragment">
+
+    <!-- Watermark Image (Fixed Background) -->
+    <ImageView
+        android:id="@+id/watermark_bg"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/bg_soft"
+        android:scaleType="centerCrop"
+        android:alpha="0.15"/>
+
+    <!-- Scrollable Content -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp"
+            android:gravity="center">
+
+            <!-- Binary Input -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Octal Input"
+                android:textSize="19sp"
+                android:textColor="@color/black"
+                android:layout_marginBottom="15dp"/>
+
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/input_text_o_b"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="@string/hint_Octal_input"
+                android:background="@drawable/edittext_bg"/>
+
+            <!-- Convert Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/submit_btn_o_b"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_margin="12dp"
+                android:text="@string/submit_btn_b"
+                app:cornerRadius="20dp"
+                app:icon="@drawable/mobiledata_arrows_24px" />
+            <!-- Decimal Output -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Binary Output"
+                android:textSize="19sp"
+                android:textColor="@color/black"
+                android:layout_marginBottom="15dp"/>
+
+            <androidx.appcompat.widget.AppCompatEditText
+                android:id="@+id/result_text_b"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:clickable="false"
+                android:focusable="false"
+                android:hint="@string/hint_binary_result"
+                android:background="@drawable/edittext_bg"/>
+
+            <!-- Steps -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Conversion Steps"
+                android:textSize="19sp"
+                android:textColor="@color/black"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="10dp"/>
+
+            <TextView
+                android:id="@+id/steps_text_o_b"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/edittext_bg"
+                android:padding="10dp"
+                android:hint="Conversion Steps"
+                android:textSize="17sp"/>
+
+            <!-- Clear -->
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/clear_o_b_result"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:backgroundTint="#F07D7D"
+                android:text="@string/clear_b_d_value"
+                android:drawableStart="@drawable/close_small_24px"
+                android:layout_marginTop="20dp"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</FrameLayout>

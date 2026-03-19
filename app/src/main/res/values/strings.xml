@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">convertor</string>
+    <!-- TODO: Remove or change this placeholder text -->
+
+    <string name="submit_btn_b">Convert</string>
+    <string name="clear_b_d_value">Clear</string>
+    <string name="hint_binary_input">Enter binary number (0 &amp; 1)</string>
+    <string name="hint_decimal_result">Decimal result</string>
+    <string name="error_invalid_binary">Invalid binary input</string>
+
+
+    <string name="hint_decimal_input">Enter Decimal number</string>
+    <string name="hint_binary_result">Binary Result </string>
+    <string name="error_invalid_decimal">Invalid Decimal input</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+
+
+    <string name="hint_Octal_input">Enter Octal number(0–7)</string>
+    <string name="hint_binary_result2">Binary Result </string>
+    <string name="error_invalid_octal">Invalid Decimal input</string>
+    <string name="hint_octal_result">Octal result</string>
+    <!-- TODO: Remove or change this placeholder text -->
+
+</resources>
